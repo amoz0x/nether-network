@@ -1,0 +1,28 @@
+{
+  "domain": "facebook.com",
+  "subdomains": [
+    "www.facebook.com",
+    "m.facebook.com",
+    "mobile.facebook.com",
+    "api.facebook.com",
+    "graph.facebook.com",
+    "developers.facebook.com",
+    "business.facebook.com",
+    "ads.facebook.com",
+    "connect.facebook.com",
+    "static.facebook.com",
+    "scontent.facebook.com",
+    "apps.facebook.com",
+    "edge-chat.facebook.com",
+    "upload.facebook.com",
+    "lookaside.facebook.com",
+    "external.facebook.com",
+    "platform.facebook.com",
+    "gaming.facebook.com",
+    "creator.facebook.com",
+    "touch.facebook.com"
+  ],
+  "timestamp": "2025-09-06T02:00:00Z",
+  "source": "nether-community",
+  "hash": "f7a2b5c8d9e1f3a4"
+}

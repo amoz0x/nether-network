@@ -1,0 +1,28 @@
+{
+  "domain": "github.com",
+  "subdomains": [
+    "www.github.com",
+    "api.github.com",
+    "gist.github.com",
+    "raw.github.com",
+    "docs.github.com",
+    "help.github.com",
+    "status.github.com",
+    "education.github.com",
+    "classroom.github.com",
+    "desktop.github.com",
+    "pages.github.com",
+    "codeload.github.com",
+    "media.github.com",
+    "assets-cdn.github.com",
+    "render.github.com",
+    "registry.github.com",
+    "pkg.github.com",
+    "npm.pkg.github.com",
+    "maven.pkg.github.com",
+    "containers.pkg.github.com"
+  ],
+  "timestamp": "2025-09-06T02:00:00Z",
+  "source": "nether-community",
+  "hash": "b9d4e3f2a1c6d8e5"
+}

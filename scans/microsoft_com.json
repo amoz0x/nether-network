@@ -1,0 +1,28 @@
+{
+  "domain": "microsoft.com",
+  "subdomains": [
+    "www.microsoft.com",
+    "azure.microsoft.com",
+    "portal.azure.com",
+    "login.microsoftonline.com",
+    "outlook.com",
+    "office.com",
+    "teams.microsoft.com",
+    "docs.microsoft.com",
+    "support.microsoft.com",
+    "technet.microsoft.com",
+    "msdn.microsoft.com",
+    "developer.microsoft.com",
+    "visualstudio.microsoft.com",
+    "github.com",
+    "aka.ms",
+    "download.microsoft.com",
+    "update.microsoft.com",
+    "windowsupdate.microsoft.com",
+    "xbox.microsoft.com",
+    "store.microsoft.com"
+  ],
+  "timestamp": "2025-09-06T02:00:00Z",
+  "source": "nether-community",
+  "hash": "c5d8e2f1a9b4c7d6"
+}
