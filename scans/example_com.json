@@ -1,0 +1,15 @@
+{
+  "domain": "example.com",
+  "subdomains": [
+    "www.example.com",
+    "mail.example.com",
+    "ftp.example.com",
+    "admin.example.com",
+    "api.example.com",
+    "blog.example.com",
+    "shop.example.com"
+  ],
+  "timestamp": "2025-09-06T01:50:00Z", 
+  "source": "nether-community",
+  "hash": "b7d5f3c8e2a9b4f1"
+}

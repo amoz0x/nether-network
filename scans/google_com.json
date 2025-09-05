@@ -1,0 +1,28 @@
+{
+  "domain": "google.com",
+  "subdomains": [
+    "www.google.com",
+    "mail.google.com", 
+    "maps.google.com",
+    "drive.google.com",
+    "docs.google.com",
+    "photos.google.com",
+    "calendar.google.com",
+    "translate.google.com",
+    "news.google.com",
+    "images.google.com",
+    "accounts.google.com",
+    "developers.google.com",
+    "cloud.google.com",
+    "analytics.google.com",
+    "ads.google.com",
+    "support.google.com",
+    "admin.google.com",
+    "classroom.google.com",
+    "meet.google.com",
+    "chat.google.com"
+  ],
+  "timestamp": "2025-09-06T01:50:00Z",
+  "source": "nether-community",
+  "hash": "a8c4e2b9f1d3e7a6"
+}
